@@ -1,0 +1,21 @@
+
+on:
+  push:
+    branches: [main, principal]
+  pull_request:
+    branches: [main, principal]
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar proyecto
+        uses: actions/checkout@v4
+
+      - name: Instalar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Ejecutar pruebas
+        run: python -m unittest discover -s . -p "test*.py"
