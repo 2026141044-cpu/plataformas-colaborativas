@@ -65,6 +65,10 @@ No se necesitan contraseñas, tokens ni claves API para este ejemplo. No agregue
 - Alexander Sandro Mauricio Palpa
 - Carlos Antonio Condor Vargas
 - [TERCER INTEGRANTE: completar]
+## Trabajo colaborativo
 
+Este proyecto permite practicar el uso de Git y GitHub.
+Los integrantes pueden realizar cambios, revisar aportes
+y trabajar mediante ramas y solicitudes de extracción.
 **Curso:** Herramientas Tecnológicas para Ingeniería
 **Docente:** Ing. Enrique Huaylinos Gonzales
